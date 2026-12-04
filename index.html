@@ -15,12 +15,14 @@
     <h1>ระบบยืม-คืนอุปกรณ์</h1>
 
     <!-- CP4: เปลี่ยน ... เป็นชื่อของตัวเอง (ไม่ต้องใส่รหัสนักศึกษา) -->
-    <p id="developer">ผู้พัฒนา: ...</p>
+    <p id="developer">ผู้พัฒนา: นายพิธินัย ชัยนเรศ</p>
 
-    <p id="summary">กำลังโหลดข้อมูล</p>
-    <h1>Test</h1>
+    <div class="inventory-heading">
+      <h2 id="inventory-title">รายการอุปกรณ์</h2>
+      <p id="summary" role="status">กำลังโหลดข้อมูล</p>
+    </div>
     <!-- CP5: รายการอุปกรณ์จะแสดงในกล่องนี้ -->
-    <ul id="equipment-list"></ul>
+    <ul id="equipment-list" aria-labelledby="inventory-title" role="list"></ul>
   </main>
   <script type="module" src="/main.js"></script>
 </body>
