@@ -9,7 +9,14 @@ const equipmentList = document.querySelector('#equipment-list')
 
 for (const item of items) {
   const row = document.createElement('li')
-  const status = item.available ? 'ว่าง' : 'ถูกยืม'
-  row.textContent = `${item.name} (${status})`
+  const name = document.createElement('span')
+  name.className = 'equipment-name'
+  name.textContent = item.name
+
+  const status = document.createElement('span')
+  status.className = item.available ? 'status available' : 'status borrowed'
+  status.textContent = item.available ? 'ว่าง' : 'ถูกยืม'
+
+  row.append(name, ' ', status)
   equipmentList.append(row)
 }
